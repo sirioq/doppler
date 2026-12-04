@@ -62,7 +62,7 @@ canvas{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 2
  <div class="panel"><div class="panel-title">Animation</div>
   <div class="toggle-group" style="grid-template-columns:1fr 1fr"><button class="btn btn-primary" id="play">⏸ Pause</button><button class="btn btn-ghost" id="restart">↺ Restart</button></div>
   <label class="chk"><input type="checkbox" id="cen"> Show where each wave was emitted</label>
-  <label class="chk"><input type="checkbox" id="wk" checked> Show workings</label>
+  <label class="chk"><input type="checkbox" id="wk"> Show workings</label>
  </div>
  <div class="panel"><div class="panel-title">Listen (sound)</div>
   <div class="toggle-group" style="grid-template-columns:repeat(3,1fr)" id="snd">
@@ -77,7 +77,7 @@ canvas{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 2
   <div class="pill"><span class="pill-label" style="color:var(--green)">Heard at B</span><span class="pill-value" id="sB"></span></div>
  </div>
  <div class="chart-card" id="cc"><canvas id="cv"></canvas></div>
- <div class="chart-card" id="wcard">
+ <div class="chart-card" id="wcard" style="display:none">
   <div class="card-title">Workings</div>
   <div class="work" id="work"></div>
  </div>
